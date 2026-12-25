@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Harbor &amp; Pine Realty — Concept Demo by Bloom Digital Co.</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12263A;--navy2:#0C1B2B;--brass:#B08D57;--brass2:#8F6F3E;--ivory:#F7F2E9;--paper:#FFFDF7;--slate:#5A6B7A;--line:#D8CDB8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Jost,sans-serif;background:var(--ivory);color:var(--navy);overflow-x:hidden}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--ivory);border-bottom:1px solid var(--navy)}
+nav{display:flex;align-items:center;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none;white-space:nowrap}
+.mark{width:42px;height:42px;flex:none;border-radius:50%;background:var(--navy);color:var(--ivory);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:15px;white-space:nowrap}
+.mark i{color:var(--brass);font-style:normal}
+.logo b{font-family:"Cormorant Garamond",serif;font-size:23px;font-weight:700;letter-spacing:.01em}.logo b em{color:var(--brass2);font-style:italic}
+.links{display:flex;gap:26px;margin-left:auto}.links a{color:var(--navy);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.cta{margin-left:auto;flex:none;background:var(--navy);color:var(--ivory);border:2px solid var(--navy);border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:3px 3px 0 var(--brass)}
+.cta:hover,.cta:active,.cta:focus-visible{background:var(--brass);border-color:var(--brass);color:#fff}
+@media(min-width:761px){.links+.cta{margin-left:0}}
+.hero{padding:58px 0 0;text-align:center}
+.kicker{font-family:"Space Mono",monospace;letter-spacing:.3em;text-transform:uppercase;color:var(--brass2);font-size:12px;font-weight:700}
+h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(54px,13vw,112px);line-height:.95;margin:18px auto;max-width:900px}
+h1 em{color:var(--brass2);font-style:italic}
+.hero p{max-width:580px;margin:auto;color:var(--slate);font-size:18px;line-height:1.55}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px 0 42px}
+.btn{display:inline-block;border-radius:999px;padding:14px 30px;text-decoration:none;font-weight:700;font-size:16px;border:2px solid var(--navy);cursor:pointer;font-family:inherit;box-shadow:4px 4px 0 var(--brass);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--brass)}
+.btn.primary{background:var(--navy);color:var(--ivory)}.btn.ghost{color:var(--navy);background:transparent}
+.btn.primary:hover,.btn.primary:active,.btn.primary:focus-visible{background:var(--brass);color:#fff}
+.btn.ghost:hover,.btn.ghost:active,.btn.ghost:focus-visible{background:var(--navy);color:var(--ivory)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--navy);background:var(--paper)}
+.stats div{padding:22px 10px;text-align:center;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats b{font-family:"Cormorant Garamond",serif;font-size:40px;display:block;color:var(--brass2);line-height:1}
+.stats span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--slate)}
+section{padding:64px 0}.sec-head{text-align:center;margin-bottom:30px}
+.sec-no{font-family:"Space Mono",monospace;letter-spacing:.28em;text-transform:uppercase;color:var(--brass2);font-size:12px;font-weight:700}
+h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(40px,9vw,68px);line-height:1;margin-top:10px}h2 em{color:var(--brass2);font-style:italic}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+.fbtn{border:2px solid var(--navy);background:transparent;color:var(--navy);border-radius:999px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
+.fbtn.on{background:var(--navy);color:var(--ivory);box-shadow:3px 3px 0 var(--brass)}
+.fbtn:active{transform:translate(2px,2px)}
+.count{text-align:center;color:var(--slate);margin-bottom:24px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--paper);border:1.5px solid var(--navy);box-shadow:6px 6px 0 var(--line);overflow:hidden;display:flex;flex-direction:column}
+.card:nth-child(odd){transform:rotate(-.6deg)}.card:nth-child(even){transform:rotate(.6deg)}
+.scene{height:190px;position:relative;overflow:hidden;border-bottom:1.5px solid var(--navy)}
+.scene .sun{position:absolute;width:54px;height:54px;border-radius:50%;background:#E9C46A;top:22px;right:26px}
+.scene .house{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);width:150px;height:92px;background:var(--paper);border:2px solid var(--navy)}
+.scene .roof{position:absolute;left:50%;bottom:118px;transform:translateX(-50%);width:0;height:0;border-left:92px solid transparent;border-right:92px solid transparent;border-bottom:52px solid var(--navy)}
+.scene .door{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);width:34px;height:58px;background:var(--brass);border:2px solid var(--navy);border-bottom:0}
+.scene .win{position:absolute;bottom:72px;width:30px;height:30px;background:#BFD6DE;border:2px solid var(--navy)}
+.scene .win.l{left:calc(50% - 62px)}.scene .win.r{right:calc(50% - 62px)}
+.scene .ground{position:absolute;left:0;right:0;bottom:0;height:34px;background:var(--navy)}
+.tag{position:absolute;top:14px;left:14px;background:var(--ivory);border:1.5px solid var(--navy);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;z-index:2}
+.body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.price{font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:700;color:var(--brass2);line-height:1}
+.body h3{font-family:"Cormorant Garamond",serif;font-size:27px;line-height:1.1}
+.loc{color:var(--slate)}
+.meta{display:flex;gap:16px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto;font-weight:600}
+.enq{margin-top:14px;background:var(--navy);color:var(--ivory);border:2px solid var(--navy);border-radius:999px;padding:11px;font:inherit;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 var(--brass)}
+.enq:hover,.enq:active,.enq:focus-visible{background:var(--brass);color:#fff}
+.empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--slate);font-size:18px}
+.enquiry{background:var(--navy);color:var(--ivory)}
+.enquiry h2 em{color:#E9C46A}.enquiry .sec-no{color:#E9C46A}
+.enquiry p.lead{text-align:center;color:#C7D2DC;max-width:560px;margin:14px auto 30px;font-size:17px;line-height:1.55}
+form{max-width:620px;margin:auto;display:grid;gap:14px}
+label{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#E9C46A}
+input,select,textarea{width:100%;padding:14px 16px;border:2px solid var(--ivory);border-radius:12px;background:var(--paper);color:var(--navy);font:inherit;font-size:16px;margin-top:6px}
+textarea{min-height:96px;resize:vertical}
+.send{background:var(--brass);color:#fff;border:2px solid var(--brass);border-radius:999px;padding:15px;font:inherit;font-weight:700;font-size:17px;cursor:pointer;box-shadow:4px 4px 0 #000}
+.send:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #000}
+.confirm{display:none;max-width:620px;margin:22px auto 0;background:var(--paper);color:var(--navy);border:2px solid var(--brass);border-radius:16px;padding:20px;text-align:center;font-size:17px;line-height:1.5}
+.confirm.show{display:block}
+footer{padding:38px 0;text-align:center;color:var(--slate);line-height:1.7}
+footer b{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--navy)}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.links{display:none}.logo b{font-size:15px;white-space:nowrap}.mark{width:38px;height:38px}.cta{padding:8px 14px;font-size:14px}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div{border-bottom:1px solid var(--line)}.stats div:nth-child(3),.stats div:nth-child(4){border-bottom:0}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.card{max-width:360px;width:100%;margin:auto}.btns .btn{width:min(300px,100%);text-align:center}.hero{padding-top:40px}section{padding:48px 0}}
+</style></head><body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#"><span class="mark" aria-hidden="true"><span>H<i>&amp;</i>P</span></span><b>Harbor <em>&amp; Pine</em></b></a>
+<div class="links"><a href="#collection">Collection</a><a href="#enquire">Enquire</a></div>
+<a class="cta" href="#enquire">Book a viewing</a>
+</nav></div></header>
+<main>
+<div class="wrap hero">
+<p class="kicker">Harbor &amp; Pine Realty · Concept demo</p>
+<h1>Homes with<br>a <em>harbor</em> light.</h1>
+<p>A curated collection, not a portal dump. Six homes, honest prices, beds and baths up front — enquire in one tap.</p>
+<div class="btns"><a class="btn primary" href="#collection">View the collection</a><a class="btn ghost" href="#enquire">Talk to an advisor</a></div>
+</div>
+<div class="wrap"><div class="stats">
+<div><b>6</b><span>Homes listed</span></div><div><b>3–5</b><span>Bedrooms</span></div><div><b>48h</b><span>Viewing reply</span></div><div><b>1</b><span>Advisor, start to keys</span></div>
+</div></div>
+<section id="collection"><div class="wrap">
+<div class="sec-head"><span class="sec-no">No. 01 — The collection</span><h2>Choose by <em>beds &amp; budget</em></h2></div>
+<div class="filters" role="group" aria-label="Filter by bedrooms">
+<button class="fbtn on" data-beds="all" type="button">All beds</button>
+<button class="fbtn" data-beds="3" type="button">3 beds</button>
+<button class="fbtn" data-beds="4" type="button">4 beds</button>
+<button class="fbtn" data-beds="5" type="button">5 beds</button>
+</div>
+<div class="filters" role="group" aria-label="Filter by price">
+<button class="fbtn on" data-price="all" type="button">Any price</button>
+<button class="fbtn" data-price="500" type="button">Under $500k</button>
+<button class="fbtn" data-price="750" type="button">$500–750k</button>
+<button class="fbtn" data-price="9999" type="button">$750k+</button>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+<section class="enquiry" id="enquire"><div class="wrap">
+<div class="sec-head"><span class="sec-no">No. 02 — Private enquiry</span><h2>Book a <em>private viewing</em></h2></div>
+<p class="lead">Tell us which home caught your eye. In a real site this lands straight in the advisor's inbox — here it's a demo, so no real viewing is held.</p>
+<form id="form">
+<div><label for="name">Your name</label><input id="name" required autocomplete="name" placeholder="e.g. Sarah Mitchell"></div>
+<div><label for="email">Email</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+<div><label for="home">Home</label><select id="home"></select></div>
+<div><label for="msg">Message</label><textarea id="msg" placeholder="We'd love a Saturday viewing…"></textarea></div>
+<button class="send" type="submit">Send enquiry</button>
+</form>
+<div class="confirm" id="confirm" role="status"></div>
+</div></section>
+</main>
+<footer><div class="wrap"><b>Harbor &amp; Pine Realty</b><br>Concept demo by Bloom Digital Co. — fictional listings, real working filters.<br>We design websites using AI — AI-native design, human-checked code.</div></footer>
+<script>
+const HOMES=[
+{name:"The Lighthouse Cottage",loc:"Harbor Lane, Bayview",price:425,beds:3,baths:2,sqft:"1,640",tag:"New",bg:"#DCE8EC"},
+{name:"Pinewood Family House",loc:"Pinewood Drive, Cedar Falls",price:585,beds:4,baths:3,sqft:"2,310",tag:"Open Sat",bg:"#E4E7D8"},
+{name:"The Captain's Residence",loc:"Cliff Road, Bayview",price:890,beds:5,baths:4,sqft:"3,420",tag:"Featured",bg:"#EFE3D0"},
+{name:"Maple Street Townhouse",loc:"Maple Street, Old Town",price:465,beds:3,baths:2,sqft:"1,780",tag:"New",bg:"#F0E2DC"},
+{name:"The Orchard House",loc:"Orchard Way, Cedar Falls",price:695,beds:4,baths:3,sqft:"2,640",tag:"Open Sun",bg:"#E7EBD9"},
+{name:"Harbor View Estate",loc:"Harbor View, Bayview",price:1150,beds:5,baths:5,sqft:"4,180",tag:"Featured",bg:"#DCE4EE"}];
+let beds="all",price="all";
+const grid=document.getElementById("grid"),count=document.getElementById("count"),sel=document.getElementById("home");
+sel.innerHTML=HOMES.map(h=>`<option>${h.name} — $${h.price}k</option>`).join("")+"<option>Not sure yet — advise me</option>";
+function priceOK(p){if(price==="all")return true;if(price==="500")return p<500;if(price==="750")return p>=500&&p<=750;return p>750}
+function render(){
+ const list=HOMES.filter(h=>(beds==="all"||h.beds==beds)&&priceOK(h.price));
+ count.textContent=list.length?`Showing ${list.length} of ${HOMES.length} homes`:"";
+ grid.innerHTML=list.length?list.map(h=>`<article class="card">
+  <div class="scene" style="background:${h.bg}"><span class="tag">${h.tag}</span><span class="sun"></span><span class="roof"></span><span class="house"></span><span class="win l"></span><span class="win r"></span><span class="door"></span><span class="ground"></span></div>
+  <div class="body"><div class="price">$${h.price.toLocaleString()},000</div><h3>${h.name}</h3><p class="loc">${h.loc}</p>
+  <div class="meta"><span>${h.beds} beds</span><span>${h.baths} baths</span><span>${h.sqft} sq ft</span></div>
+  <button class="enq" type="button" data-home="${h.name} — $${h.price}k">Enquire about this home</button></div></article>`).join("")
+ :`<p class="empty">No homes match that combination — try widening the price.</p>`;
+ grid.querySelectorAll(".enq").forEach(b=>b.onclick=()=>{sel.value=b.dataset.home;document.getElementById("enquire").scrollIntoView({behavior:"smooth"});});
+}
+document.querySelectorAll("[data-beds]").forEach(b=>b.onclick=()=>{beds=b.dataset.beds;document.querySelectorAll("[data-beds]").forEach(x=>x.classList.toggle("on",x===b));render()});
+document.querySelectorAll("[data-price]").forEach(b=>b.onclick=()=>{price=b.dataset.price;document.querySelectorAll("[data-price]").forEach(x=>x.classList.toggle("on",x===b));render()});
+render();
+document.getElementById("form").onsubmit=e=>{e.preventDefault();
+ const n=document.getElementById("name").value.trim(),c=document.getElementById("confirm");
+ c.innerHTML=`Thank you, <b>${n}</b>. Your enquiry about <b>${sel.value}</b> is ready to send.<br><small>Demo only — on a real site the advisor replies within 48 hours.</small>`;
+ c.classList.add("show");c.scrollIntoView({behavior:"smooth",block:"center"});};
+</script></body></html>
